@@ -1,6 +1,9 @@
 # 🎯 ResumeIQ — AI Resume Analyser
 
+**🌐 Live Demo:** [https://resumeiq-ai-resume-analyser-lejppdlmiplt5njpcmfiis.streamlit.app/](https://resumeiq-ai-resume-analyser-lejppdlmiplt5njpcmfiis.streamlit.app/)
+
 > A recruiter-grade resume analysis tool for internship applicants. Upload your PDF resume, select a target role, and receive a detailed scorecard with ATS keyword matching, skill-gap analysis, and personalised improvement suggestions — all in a polished Streamlit dashboard.
+
 
 ---
 
